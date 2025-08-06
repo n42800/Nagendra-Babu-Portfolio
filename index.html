@@ -2,70 +2,99 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Nagendra Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nagendra Babu Ganipisetty | Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <div class="container">
-    <header>
-      <div class="profile-img">
-        <img src="image.png" alt="Nagendra Babu Ganipisetty">
-      </div>
-      <h1>Nagendra Babu Ganipisetty</h1>
-      <p>Web Developer | Python | HTML/CSS/JS | Flask | SQL</p>
-    </header>
+  <header class="container">
+    <img src="image.png" alt="Nagendra Babu Ganipisetty" id="profile-photo" />
+    <br />
+    <!--<label for="photo-upload" class="upload-label" title="Upload your photo">Upload Your Photo</label>
+    <input type="file" id="photo-upload" accept="image/*" />-->
+    <h1>Nagendra Babu Ganipisetty</h1>
+    <p><em>Recent Master’s Graduate | Data Analyst | Python & Cloud Enthusiast</em></p>
+  </header>
 
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
+  <main class="container">
     <section id="about">
       <h2>About Me</h2>
-      <p>
-        I am a Master’s graduate in Information Technology Management with a strong passion for front-end and back-end web development. I’ve worked on academic and real-world projects using HTML, CSS, JavaScript, Flask, and SQL.
+      <p>Recent Master’s graduate in Information Technology and Management with a solid understanding of software development, databases, and data analysis. Skilled in Python, SQL, and cloud tools with hands-on experience from academic projects. Strong problem-solving abilities and a collaborative mindset. Eager to contribute to a dynamic team in a junior position.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>Master of Science in Information Technology Management</strong><br />
+      Concordia University, St. Paul<br />
+      Aug 2023 – Dec 2024<br />
+      GPA: 4.00 / 4.00
       </p>
+      <p><strong>Project:</strong> Student Performance Dashboard<br />
+      <em>Tech Stack:</em> HTML, CSS, Bootstrap, JavaScript, Python (Flask), Pandas, Matplotlib, SQLite<br />
+      Developed an interactive web-based dashboard to analyze and visualize student performance data using Python, Pandas, and Matplotlib. Designed a simple front-end using HTML and Bootstrap, integrated backend using Flask. Users could filter results by subject, grade, and attendance to identify trends.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Professional Experience</h2>
+      <p><strong>Data Analyst</strong><br />
+      Trylogic Soft Solutions | India<br />
+      May 2021 – June 2023</p>
+      <ul>
+        <li>Used data annotation tools such as Labelbox, CVAT, and VGG Image Annotator for image and video labeling tasks.</li>
+        <li>Annotated and categorized large datasets for image classification, object detection, text classification, and entity recognition.</li>
+        <li>Collaborated with product and business stakeholders to translate requirements into actionable reports and collaborated with ML engineers to improve label guidelines.</li>
+        <li>Used Python scripts to preprocess datasets and validate data consistency.</li>
+        <li>Experience with SQL queries for data extraction and reporting.</li>
+        <li>Familiar with AWS and Azure cloud services.</li>
+        <li>Built small-scale web apps using HTML, CSS, JavaScript, and Python (Flask/Django).</li>
+        <li>Created data visualizations using Tableau, Power BI, Matplotlib, and Seaborn.</li>
+        <li>Operated within Agile environment using Azure DevOps.</li>
+      </ul>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
-      <div class="card">
-        <h3>Student Performance Dashboard</h3>
-        <p>Designed and developed a web-based dashboard to analyze and visualize academic performance data for students. The application allowed users to filter performance by subject, grade level, and attendance rates to uncover actionable insights. I used Flask to build a lightweight backend and handled data processing with Pandas, while Matplotlib generated real-time charts. The front-end UI was built using HTML, Bootstrap, and JavaScript, ensuring a responsive and user-friendly experience. This project strengthened my ability to integrate front-end and back-end components into a single cohesive web app.</p>
-      </div>
-      <div class="card">
-        <h3>Task Manager Web App</h3>
-        <p>Built a personal task management system that allows users to create, read, update, and delete tasks. This CRUD-based application includes features like login authentication, task categorization by priority and deadline, and status filters. I developed the front-end using HTML/CSS and vanilla JavaScript, and built the back-end using Flask with SQLite as the database. The app provides an intuitive interface and efficient task tracking. This project showcases my understanding of server-side routing, session handling, and database integration in a real-world use case.</p>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <h3>Student Performance Dashboard</h3>
+          <p>Interactive web-based dashboard using Flask, Pandas, and Matplotlib to visualize student performance data with filters for subject, grade, and attendance.</p>
+          <p><strong>Tech Stack:</strong> Python (Flask), Pandas, Matplotlib, Bootstrap, SQLite</p>
+          <!--<a href="#" class="btn" aria-disabled="true">Live Demo (Coming Soon)</a>
+          <a href="https://github.com/ganipisetty/student-performance-dashboard" target="_blank" class="btn btn-code">View Code</a>-->
+        </div>
+
+        <div class="project-card">
+          <h3>Data Annotation & Labeling Pipeline</h3>
+          <p>Performed large-scale image and video annotation for ML projects using tools like Labelbox and CVAT. Automated preprocessing and validation with Python scripts.</p>
+          <p><strong>Skills Used:</strong> Python, Labelbox, CVAT, JSON, CSV</p>
+         <!-- <a href="#" class="btn" aria-disabled="true">Sample Dataset (Coming Soon)</a>
+          <a href="https://github.com/ganipisetty/data-annotation-pipeline" target="_blank" class="btn btn-code">View Scripts</a>-->
+        </div>
+
       </div>
     </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <ul class="skills-list">
-        <li>HTML5 & CSS3</li>
-        <li>JavaScript</li>
-        <li>Python & Flask</li>
-        <li>SQL & SQLite</li>
-        <li>Git & GitHub</li>
-        <li>Bootstrap</li>
-      </ul>
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div>
+        <span class="cert-badge">Python for Data Science and Machine Learning – Udemy</span>
+        <span class="cert-badge">Application Developer Web and Mobile – Trylogic Soft Solutions, India</span>
+        <span class="cert-badge">Data Analysis & Process Management – In Progress</progress></span>
+      </div>
     </section>
 
     <section id="contact">
       <h2>Contact</h2>
-      <p>Email: ganipisetty428@gmail.com</p>
-      <p>Phone: +1 651-248-7221</p>
-      <p>LinkedIn: <a href="#">Your LinkedIn</a></p>
+      <div class="contact-info">
+        <p>Email: <a href="mailto:ganipisetty428@gmail.com">ganipisetty428@gmail.com</a></p>
+        <p>Phone: +1 651-248-7221</p>
+     <p>LinkedIn: <a href="https://www.linkedin.com/in/nagendra-babu-a996b418b" target="_blank" rel="noopener">linkedin.com/in/nagendra-babu-a996b418b</a></p>
+      </div>
     </section>
+  </main>
 
-    <footer>
-      <p>&copy; 2025 Nagendra Babu Ganipisetty</p>
-    </footer>
-  </div>
-
+  <script src="script.js"></script>
 </body>
 </html>
